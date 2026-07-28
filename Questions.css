@@ -1,0 +1,151 @@
+.questions{
+    padding:80px 0;
+}
+
+.question-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.question-heading h1{
+    font-size:42px;
+    color:#111827;
+    margin-bottom:15px;
+}
+
+.question-heading p{
+    color:#6B7280;
+}
+
+.topic-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:50px;
+}
+
+.topic-buttons button{
+    padding:12px 24px;
+    border:none;
+    border-radius:30px;
+    background:#EEF2FF;
+    color:#4F46E5;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.topic-buttons button:hover{
+    background:#4F46E5;
+    color:white;
+}
+
+.question-list{
+    max-width:800px;
+    margin:auto;
+}
+
+.question-card{
+    background:white;
+    padding:22px 25px;
+    margin-bottom:18px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+    transition:.3s;
+}
+
+.question-card:hover{
+    transform:translateX(8px);
+    border-left:5px solid #4F46E5;
+}
+
+.question-card h3{
+    font-size:20px;
+    color:#111827;
+}
+
+.question-bottom{
+    margin-top:60px;
+    text-align:center;
+}
+
+.question-bottom h2{
+    margin-bottom:20px;
+    color:#111827;
+}
+
+.question-bottom button{
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:#4F46E5;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+
+  .questions {
+    padding: 70px 20px;
+  }
+
+  .question-heading h1 {
+    font-size: 34px;
+  }
+
+  .question-list {
+    max-width: 100%;
+  }
+
+  .question-card {
+    padding: 20px;
+  }
+
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .questions {
+    padding: 60px 20px;
+  }
+
+  .question-heading h1 {
+    font-size: 28px;
+  }
+
+  .question-heading p {
+    font-size: 15px;
+  }
+
+  .topic-buttons {
+    gap: 10px;
+  }
+
+  .topic-buttons button {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .question-card {
+    padding: 18px;
+  }
+
+  .question-card h3 {
+    font-size: 18px;
+  }
+
+  .question-bottom h2 {
+    font-size: 22px;
+  }
+
+  .question-bottom button {
+    width: 100%;
+    padding: 15px;
+  }
+
+}

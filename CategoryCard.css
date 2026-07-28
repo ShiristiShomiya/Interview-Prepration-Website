@@ -1,0 +1,116 @@
+.category-section{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    margin-top:50px;
+}
+
+.category-card{
+    background:#fff;
+    padding:30px 20px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+    cursor:pointer;
+}
+
+.category-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(124,58,237,.15);
+}
+
+.cardicon{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.html{
+    color:#E34F26;
+}
+
+.css{
+    color:#1572B6;
+}
+
+.js{
+    color:#F7DF1E;
+}
+
+.react{
+    color:#61DAFB;
+}
+
+.node{
+    color:#3C873A;
+}
+
+.mongo{
+    color:#47A248;
+}
+
+.sql{
+    color:#00758F;
+}
+
+.dbms{
+    color:#7C3AED;
+}
+
+.category-card h3{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.category-card p{
+    color:#6B7280;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+
+  .category-section {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .category-card {
+    padding: 25px 18px;
+  }
+
+  .icon {
+    font-size: 45px;
+  }
+
+  .category-card h3 {
+    font-size: 20px;
+  }
+
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .category-section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 30px;
+  }
+
+  .category-card {
+    padding: 20px;
+  }
+
+  .icon {
+    font-size: 40px;
+  }
+
+  .category-card h3 {
+    font-size: 18px;
+  }
+
+  .category-card p {
+    font-size: 14px;
+  }
+
+}

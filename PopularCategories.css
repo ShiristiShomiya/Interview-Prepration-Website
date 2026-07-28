@@ -1,0 +1,38 @@
+.popular{
+    padding:70px 0;
+}
+
+.popular h2{
+    font-size:30px;
+    color:#111827;
+    margin-bottom:15px;
+    color: #4F46E5;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+
+  .popular {
+    padding: 80px 20px;
+  }
+
+  .popular h2 {
+    font-size: 26px;
+    text-align: center;
+  }
+
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .popular {
+    padding: 60px 20px;
+  }
+
+  .popular h2 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+}
